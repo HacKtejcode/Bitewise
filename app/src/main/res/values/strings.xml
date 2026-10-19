@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BiteWise</string>
+    <string name="search_placeholder">Search dishes, cuisines, or stalls…</string>
+    <string name="compare_title">Price &amp; Value Matrix</string>
+    <string name="food_court_map">Food Court Map</string>
+    <string name="group_tray">Split Tray</string>
+    <string name="malls_title">Food Courts</string>
+    <string name="admin_title">Stall Controls</string>
+</resources>

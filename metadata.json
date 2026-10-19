@@ -1,0 +1,6 @@
+{
+  "name": "BiteWise",
+  "description": "Cloud-based food court price comparison and group split-bill system",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
